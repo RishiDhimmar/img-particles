@@ -50,7 +50,7 @@ export default function App() {
     const file = e.target.files[0];
     if (!file) return;
     setImageUrl(URL.createObjectURL(file));
-    setStage(PART_1);
+    setStage(PART_3);
   };
 
   const advance = () => {
